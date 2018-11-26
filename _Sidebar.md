@@ -1,0 +1,2 @@
+- [Introduction](https://github.com/DCzajkowski/colloquy/wiki/Introduction)
+- [Installation](https://github.com/DCzajkowski/colloquy/wiki/Installation)
